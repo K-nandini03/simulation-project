@@ -1,2 +1,2 @@
 # simulation-project
-Bank Managemeny system
+Bank Mamagement system
